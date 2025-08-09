@@ -1,0 +1,691 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&family=Jaldi:wght@400;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap');
+
+@font-face {
+    font-family: 'Albert Sans';
+    src: url('/fonts/AlbertSans-Regular.ttf') format('truetype');
+    font-weight: 400; 
+    font-style: normal;
+}
+
+:root {
+    --color--orange: #FF5600;
+    --color--black: #000000;
+    --color--bezheviy: #F7F6F1;
+    --color--drag: #4F30FF;
+    --color--background--first: #F1F0FF;
+    --color--drag--opacity: #978FFF;
+    --color--yellow: #EAFF7D;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'AlbertSans', 'Inter', 'Jaldi', 'Libre Caslon Text', 'Istok Web', sans-serif;
+    background-color: var(--color-background-first);
+    color: var(--color-black);
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+.container__wrapper {
+    padding: 20px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.container__wrapper {
+    min-width: 320px;
+    min-height: 932px;
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.container__child {
+    max-width: 720px;
+    margin: 19px 30px;
+    padding: 40px 24px;
+    border-radius: 8px;
+}
+
+.welcome span {
+    font-weight: 700;
+}
+
+.welcome {
+    color: #000;
+    text-align: center;
+    font-family: "Libre Caslon Text";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28.8px;
+    width: 401px;
+}
+
+.base, .pers__text {
+    color: #000;
+    text-align: center;
+    font-family: "Libre Caslon Text";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28.8px;
+    width: 401px;
+    margin: 0;
+}
+
+.pers__text span {
+    color: var(--color--orange);
+    font-style: italic;
+}
+
+.wrap__items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.item {
+border-radius: 16px;
+background: var(--color--bezheviy);
+border: none;
+display: flex;
+height: 80px;
+padding: 0 16px;
+align-items: center;
+flex-shrink: 0;
+align-self: stretch;
+}
+
+.item__flex {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.item h1 {
+    color: #000;
+    font-family: "Libre Caslon Text";
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20.4px; /* 120% */
+    margin: 0;
+}
+
+.item img {
+width: 32px;
+height: 32px;
+flex-shrink: 0;
+margin-right: 12px;
+}
+
+#seriy {
+    color: rgba(0, 0, 0, 0.50);
+    font-family: "Albert Sans";
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15.6px; 
+    margin: 0;
+}
+
+.next__block__wrap {
+display: flex;
+padding: 40px 16px 60px 16px;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: -0.01px;
+background: var(--color--bezheviy);
+margin-top: 20px;
+border-radius: 32px 32px 0 0;
+}
+
+.what__you__get {
+color: #000;
+text-align: center;
+font-family: "Libre Caslon Text";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 28.8px; /* 120% */
+}
+
+.what__you__get span {
+    color: var(--color--orange);
+}
+
+.itm {
+display: flex;
+align-items: center;
+gap: 12px;
+align-self: stretch;
+}
+
+.itm h1 {
+    color: #000;
+font-family: "Albert Sans";
+font-size: 15px;
+font-style: normal;
+font-weight: 500;
+line-height: 22.5px; /* 150% */
+}
+
+.wrap__present {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.present__wrap {
+background: url(../assets/present.png) lightgray 50% / cover no-repeat;
+width: 386px;
+height: 386px;
+flex-shrink: 0;
+aspect-ratio: 1/1;
+border-radius: 115px;
+}
+
+.consult__wrapper {
+display: flex;
+width: 430px;
+padding: 0 16px 40.01px 16px;
+flex-direction: column;
+align-items: flex-start;
+gap: 16px;
+flex-shrink: 0;
+border-radius: 0 0 38px 38px;
+background: var(--color--background--first);
+margin-top: 32px;
+}
+
+.consult__zag {
+display: flex;
+height: 73px;
+flex-direction: column;
+justify-content: center;
+flex-shrink: 0;
+align-self: stretch;
+}
+
+.consult__flexbox__roditel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 50px;
+}
+
+.consult__zag h1 {
+color: #000;
+text-align: center;
+font-family: "Libre Caslon Text";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 27.8px; /* 115.833% */
+}
+
+.container__consult {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+gap: 12px;
+flex-shrink: 0;
+align-self: stretch;
+}
+
+.consult__item {
+    display: flex;
+    width: 398px;
+    padding: 20px 24px;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-shrink: 0;
+    border-radius: 16px;
+    background: #FFF;
+    box-sizing: border-box;
+    gap: 8px;
+}
+
+.flex__block h1 {
+    font-family: "Libre Caslon Text", serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+}
+
+.flex__block p {
+    font-family: "Jaldi", sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    color: #000000;
+    margin: 0;
+    line-height: 1.5;
+    font-weight: lighter;
+}
+
+.flex__block p + p {
+    margin-top: 8px;
+}
+
+.price {
+    background: url(/assets/price.svg) no-repeat center center;
+    background-size: contain; 
+    font-family: 'Inter', sans-serif;
+    width: 90px;
+    height: 100px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    font-size: 16px;
+    color: #000; 
+}
+
+.custom-checkbox {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+  }
+  
+  .custom-checkbox input[type="checkbox"] {
+    display: none; 
+  }
+  
+  .custom-checkbox .checkbox-svg {
+    width: 24px; 
+    height: 24px;
+    background-image: url('/assets/checkbox.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    margin-right: 8px;
+    transition: background-image 0.3s ease;
+  }
+  
+
+  .custom-checkbox input[type="checkbox"]:checked + .checkbox-svg {
+    background-image: url('/assets/checkbox-check.svg'); 
+  }
+  
+  .col {
+    display: flex;
+    flex-direction: column;
+    gap: 12.5px;
+  }
+
+  .phone {
+width: 42px;
+height: 80px;
+flex-shrink: 0;
+aspect-ratio: 21/40;
+  }
+
+  .flex__block.flex__row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; /* чтобы колонки растягивались */
+    align-items: flex-start;
+    gap: 16px; /* пространство между колонками */
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Левая колонка с чекбоксом и телефоном */
+  .col {
+    display: flex;
+    flex-direction: column;
+    gap: 12.5px;
+    align-items: center; /* если нужно по центру по горизонтали */
+    width: 60px; /* задайте фиксированную ширину, можно подогнать */
+  }
+  
+  /* Правая колонка — текст */
+  .right__content {
+    flex-grow: 1; /* занять доступное пространство */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  /* Заголовок */
+  .flex__block h1 {
+    font-family: "Libre Caslon Text", serif;
+    font-size: 12px; /* можно увеличить, если надо сделать больше */
+    font-weight: 700;
+    color: #000000;
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+  }
+  
+  /* Абзацы */
+  .flex__block p {
+    font-family: "Jaldi", sans-serif;
+    font-size: 10px;
+    font-weight: lighter;
+    color: #000000;
+    margin: 0;
+    line-height: 1.5;
+  }
+  
+  .flex__block p + p {
+    margin-top: 8px;
+  }
+  
+  /* Цена - справа от текста, либо под ним, если ширина узкая */
+  .price {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #000;
+    width: 90px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(/assets/price.svg) no-repeat center center;
+    background-size: contain;
+    border-radius: 8px;
+    flex-shrink: 0;
+    margin-left: 16px;
+    box-sizing: border-box;
+  }
+  
+  .get__online {
+color: #000;
+text-align: center;
+font-family: "Libre Caslon Text";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 28.8px; /* 120% */
+  }
+
+  .read__me {
+display: flex;
+padding: 16px 0;
+justify-content: center;
+align-items: center;
+align-self: stretch;
+border-radius: 40px;
+background: #000;
+color: #FFF;
+text-align: center;
+font-family: "Albert Sans";
+font-size: 17px;
+border: none;
+cursor: pointer;
+  }
+
+  .square__container {
+display: inline-flex;
+padding: 40px 16px;
+flex-direction: column;
+align-items: center;
+  }
+
+  .square__container img {
+    width: 76px;
+    height: 80px; 
+  }
+
+  .square__container h1 {
+color: #000;
+text-align: center;
+font-family: "Libre Caslon Text";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 28.8px; /* 120% */
+  }
+
+  .square__container p {
+color: #000;
+text-align: center;
+font-family: "Albert Sans";
+font-size: 15px;
+font-style: normal;
+font-weight: 500;
+line-height: 22.5px; /* 150% */
+  }
+
+  .square__container a {
+color: #000;
+font-family: "Albert Sans";
+font-size: 15px;
+font-style: normal;
+font-weight: 500;
+line-height: 22.5px;
+text-decoration-line: underline;
+text-decoration-style: solid;
+text-decoration-skip-ink: auto;
+text-decoration-thickness: auto;
+text-underline-offset: auto;
+text-underline-position: from-font;
+  }
+
+  .drago__container {
+display: flex;
+width: 430px;
+height: 321px;
+padding: 16px 16px 40px 16px;
+flex-direction: column;
+align-items: center;
+flex-shrink: 0;
+border-radius: 40px;
+background: #978FFF;
+  }
+
+  .hert__flex {
+    display: flex;
+    gap: 30px;
+  }
+
+  .hert__flex img {
+    width: 114px;
+    height: 114px;
+  }
+
+  .hert__flex h1 {
+color: #FFF;
+text-align: center;
+font-family: "Libre Caslon Text";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+  }
+
+  .hert__flex span {
+    color: var(--color--yellow);
+  }
+
+  .review-cont {
+display: flex;
+width: 398px;
+padding: 20px 16px;
+flex-direction: column;
+align-items: flex-start;
+gap: 11px;
+border-radius: 16px;
+background: #FFF;
+  }
+
+  .review-cont h1 {
+color: #000;
+font-family: "Albert Sans";
+font-size: 13px;
+font-style: normal;
+font-weight: 500;
+line-height: 15.6px; /* 120% */
+  }
+
+  .review-cont p {
+color: #000;
+font-family: "Albert Sans";
+font-size: 15px;
+font-style: normal;
+font-weight: 500;
+line-height: 22.5px; /* 150% */
+margin: 0;
+  }
+
+  .flex__block__cr {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    width: 100%;           
+}
+
+
+.flex__block__cr img {
+    width: 16.07px;
+    height: 17px;
+    max-width: 16.07px;
+}
+
+.stars {
+    margin-left: auto;
+    display: flex;
+    gap: 4px;
+}
+
+.stars span {
+    color: #FFC659;
+    font-size: 16px;
+    line-height: 1;
+}
+
+  .flex__block__cr img {
+width: 16.07px;
+height: 17px;
+max-width: 16.07px;
+  }
+
+  .drago__container {
+    display: flex;            
+    flex-direction: column;   
+    align-items: flex-start;  
+}
+
+.review-cont {
+    align-self: flex-start;  
+    margin-left: 0;          
+}
+
+.background {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    padding: 70px 8px;
+    background: var(--color--bezheviy);
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.text__wrap {
+    width: 100%; /* для корректного центрирования текста */
+}
+
+.text__wrap h1 {
+    color: #000;
+    text-align: center;
+    font-family: "Libre Caslon Text";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28.8px;
+}
+
+.text__wrap h1 span {
+    color: var(--color--orange);
+    font-family: "Libre Caslon Text";
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 28.8px;
+}
+
+
+.grid__layout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    grid-template-rows: repeat(2, auto);  
+    gap: 27px;
+    margin-top: 49px;
+}
+
+.grid img {
+    display: block; 
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.rights__wrap {
+width: 398px;
+height: 98px;
+flex-shrink: 0;
+margin-top: 63px;
+}
+
+.rights__wrap h1 {
+color: #000;
+text-align: center;
+font-family: "Albert Sans";
+font-size: 9px;
+font-style: normal;
+font-weight: 400;
+line-height: 12.6px;
+}
+
+.rights__wrap h1 span {
+    font-weight: 700;
+}
+
+.rights__wrap h1 a {
+color: #000;
+font-family: "Albert Sans";
+font-size: 9px;
+font-style: normal;
+font-weight: 400;
+line-height: 12.6px;
+text-decoration-line: underline;
+text-decoration-style: solid;
+text-decoration-skip-ink: auto;
+text-decoration-thickness: auto;
+text-underline-offset: auto;
+text-underline-position: from-font;
+}
+
+.price:hover {
+    color: var(--color--drag);
+    cursor: pointer;
+}
+
+.stars span.active img {
+    filter: brightness(1.2) sepia(1) saturate(5) hue-rotate(40deg);
+    /* пример желтого подсвечивания звезд */
+    cursor: pointer;
+}
+
+.stars span img {
+    cursor: pointer;
+    transition: filter 0.3s ease;
+}
